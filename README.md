@@ -1,4 +1,3 @@
-[README_Nestle.md](https://github.com/user-attachments/files/26351506/README_Nestle.md)
 # A Comprehensive Financial & Strategic Analysis of Nestlé India Limited
 
 **Course:** Financial Statement Analysis (BBAT35F06) | T. A. Pai Management Institute, Bangalore (Batch 2023–2027)  
